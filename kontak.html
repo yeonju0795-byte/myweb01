@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Web Pribadiku</title>
+    <style>
+        /* 🎨 CSS GLOBAL (Sama persis dengan halaman 1 & 2) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b132b;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Navigasi Menu Atas */
+        nav {
+            background-color: #1c2541;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        nav a {
+            color: #6fffe9;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 1.1rem;
+        }
+        nav a.aktif {
+            color: #ffb703;
+            border-bottom: 2px solid #ffb703;
+        }
+
+        /* Kotak Konten Utama (Sama seperti halaman 2) */
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            background-color: #1c2541;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            border: 1px solid #3a506b;
+        }
+
+        h1 { color: #ffb703; }
+        p { color: #cbd5e1; margin-bottom: 30px; }
+
+        /* 📱 SUSUNAN KOTAK KONTAK (Mengikuti struktur grid halaman 2) */
+        .grid-foto {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .box-foto {
+            background-color: #0b132b;
+            border: 1px solid #3a506b;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 220px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+
+        .box-foto:hover {
+            transform: scale(1.05);
+        }
+
+        .box-foto img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .box-foto a {
+            display: block;
+            padding: 15px;
+            font-size: 1rem;
+            color: #6fffe9;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .box-foto a:hover {
+            color: #ffb703;
+        }
+
+        /* Tombol Kembali */
+        .btn-kembali {
+            display: inline-block;
+            margin-top: 40px;
+            background-color: #3a506b;
+            color: #ffffff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .btn-kembali:hover {
+            background-color: #4a6283;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="galeri.html">Galeri Foto</a>
+        <a class="aktif" href="kontak.html">Kontak</a>
+    </nav>
+
+    <div class="container">
+        <h1>Hubungi Saya Di Sini 📞</h1>
+        <p>Silakan klik kotak di bawah ini untuk terhubung langsung dengan media sosial saya.</p>
+
+        <div class="grid-foto">
+            
+            <div class="box-foto">
+                <img src="https://images.unsplash.com/photo-1611262588024-d12430b98920" alt="Instagram">
+                <a href="https://www.instagram.com/zlldck________?igsh=bDRjcXFxMHBwazVq" target="_blank">Instagram Kirim DM →</a>
+            </div>
+
+            
+
+        </div>
+
+        <a class="btn-kembali" href="index.html">← Kembali ke Beranda</a>
+    </div>
+
+</body>
+</html>

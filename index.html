@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Web Pribadiku</title>
+    <style>
+        /* 🎨 CSS GLOBAL TEMA MIDNIGHT BLUE */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b132b; /* Biru gelap modern */
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Navigasi Menu Atas */
+        nav {
+            background-color: #1c2541;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        nav a {
+            color: #6fffe9; /* Warna cyan cerah */
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 1.1rem;
+        }
+        nav a.aktif {
+            color: #ffb703; /* Warna emas untuk halaman yang aktif */
+            border-bottom: 2px solid #ffb703;
+        }
+
+        /* Kotak Konten Utama */
+        .container {
+            max-width: 600px;
+            margin: 60px auto;
+            background-color: #1c2541;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            border: 1px solid #3a506b;
+        }
+
+        .foto-profil {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 3px solid #ffb703;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        h1 { color: #ffb703; margin-bottom: 5px; }
+        .sub { color: #6fffe9; font-weight: bold; margin-top: 0; }
+        p { color: #cbd5e1; line-height: 1.6; }
+
+        /* Tombol Link ke Halaman Kedua */
+        .btn-lanjut {
+            display: inline-block;
+            margin-top: 25px;
+            background: linear-gradient(135deg, #ffb703, #fb8500);
+            color: #023047;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+        .btn-lanjut:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <nav>
+        <a class="aktif" href="index.html">Beranda</a>
+        <a href="galeri.html">Galeri Foto</a>
+        <a href="kontak.html">Kontak</a> </nav>
+    </nav>
+
+    <div class="container">
+        <img class="foto-profil" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTie7DywmuGO2QbzHqkJqCreBClKJqjfoYkjw&s" alt="Profil">
+        
+        <h1>Halo, Saya Sumarni Dari Kelas XI TKJ 2</h1>
+        <p class="sub">Selamat Datang di Website Pribadi Saya</p>
+        
+        <p>Ini adalah halaman utama (Beranda) dari website yang saya bangun sendiri. Di sini saya membagikan cerita singkat tentang perjalanan belajar coding dan hobi yang sedang saya tekuni.</p>
+        
+        <a class="btn-lanjut" href="galeri.html">Lihat Koleksi Foto →</a>
+    </div>
+
+</body>
+</html>

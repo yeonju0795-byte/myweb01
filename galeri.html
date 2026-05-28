@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Web Pribadiku</title>
+    <style>
+        /* 🎨 CSS GLOBAL (Harus sama dengan halaman 1 agar serasi) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b132b;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Navigasi Menu Atas */
+        nav {
+            background-color: #1c2541;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        nav a {
+            color: #6fffe9;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 1.1rem;
+        }
+        nav a.aktif {
+            color: #ffb703;
+            border-bottom: 2px solid #ffb703;
+        }
+
+        /* Kotak Konten Utama */
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            background-color: #1c2541;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            border: 1px solid #3a506b;
+        }
+
+        h1 { color: #ffb703; }
+        p { color: #cbd5e1; margin-bottom: 30px; }
+
+        /* 📸 SUSUNAN GRID FOTO-FOTO */
+        .grid-foto {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap; /* Supaya kalau di HP, fotonya otomatis turun ke bawah */
+        }
+
+        .box-foto {
+            background-color: #0b132b;
+            border: 1px solid #3a506b;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 220px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .box-foto img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .box-foto span {
+            display: block;
+            padding: 10px;
+            font-size: 0.9rem;
+            color: #6fffe9;
+        }
+
+        /* Tombol Kembali ke Halaman Pertama */
+        .btn-kembali {
+            display: inline-block;
+            margin-top: 40px;
+            background-color: #3a506b;
+            color: #ffffff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .btn-kembali:hover {
+            background-color: #4a6283;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <nav>
+        <a href="index.html">Beranda</a>
+        <a class="aktif" href="galeri.html">Galeri Foto</a>
+        <a href="kontak.html">Kontak</a> </nav>
+    </nav>
+
+    <div class="container">
+        <h1>Koleksi Foto & Aktivitas 📸</h1>
+        <p>Berikut adalah beberapa foto suasana atau hobi yang saya masukkan ke dalam halaman kedua ini.</p>
+
+        <div class="grid-foto">
+    
+            <div class="box-foto">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU9MLXsnkGT94Svr9vt8tJc_C8ds16cK2kVA&s" alt="Manhwa">
+                <span>Membaca Manhwa</span>
+            </div>
+
+            <div class="box-foto">
+                <img src="https://www.humasindonesia.id/images/berita/humas-indonesia-kulik-humas-musik-lebih-dekat-68.jpeg" alt="Musik">
+                <span> Mendengarkan Musik</span>
+            </div>
+
+            <div class="box-foto">
+                <img src="https://cdnpro.eraspace.com/media/mageplaza/blog/post/s/i/situs_anime_sub_indo_primary.jpg" alt="anime">
+                <span> Menonton anime</span>
+            </div>
+
+        </div>
+
+        <a class="btn-kembali" href="index.html">← Kembali ke Beranda</a>
+    </div>
+
+</body>
+</html>
